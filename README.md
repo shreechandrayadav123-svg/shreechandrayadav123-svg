@@ -1,191 +1,236 @@
-<!-- ================================================= -->
-<!-- SHREE CHANDRA YADAV - PROFESSIONAL GITHUB PROFILE -->
-<!-- ================================================= -->
-
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:07111F,50:164B78,100:7B2FF7&height=220&section=header&text=SHREE%20CHANDRA%20YADAV&fontSize=42&fontColor=FFFFFF&fontAlignY=38&animation=twinkling&desc=DEVELOPER%20%7C%20TECHNOLOGY%20%7C%20INNOVATION&descAlignY=60&descSize=16" width="100%"/>
+<img src="./assets/profile.webp" width="190" alt="Shree Chandra Yadav"/>
 
-<img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&weight=700&size=22&duration=3000&pause=1000&color=37D7FF&center=true&vCenter=true&width=650&lines=Welcome+To+My+Digital+World;Building+My+Technology+Journey;Learning+%7C+Developing+%7C+Innovating" />
+# SHREE CHANDRA YADAV
 
-<br/>
+### DEVELOPER · TECHNOLOGY · INNOVATION
+
+<img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&weight=700&size=18&duration=3000&pause=1000&color=37D7FF&center=true&vCenter=true&width=650&lines=Welcome+to+my+digital+world;Learning+%7C+Building+%7C+Improving;Exploring+software+and+AI+technology" />
 
 [![GitHub](https://img.shields.io/badge/GitHub-Profile-181717?style=for-the-badge&logo=github)](https://github.com/shreechandrayadav123-svg)
-[![Profile Views](https://komarev.com/ghpvc/?username=shreechandrayadav123-svg&style=for-the-badge&color=blueviolet)](https://github.com/shreechandrayadav123-svg)
 
 </div>
 
 ---
-
-# 👨‍💻 ABOUT ME
-
-Hello! I am **SHREE CHANDRA YADAV**.
-
-Welcome to my professional developer profile.
-
-I am interested in software development, web technologies, automation, artificial intelligence and modern IT systems.
-
-My goal is to learn, build and improve technology projects.
-
-- 💻 Interested in Software Development
-- 🌐 Interested in Web Development
-- 🤖 Exploring Artificial Intelligence
-- 🔐 Interested in Cyber Security
-- 🚀 Building Personal IT Projects
-- 📚 Always Learning New Technologies
-
----
-
-# 🛠️ TECHNICAL SKILLS
 
 <div align="center">
 
-<img src="https://skillicons.dev/icons?i=html,css,js,python,cpp,php,react,nodejs,mysql,github,vscode&theme=dark" />
+## ◈ MY DIGITAL CONTROL CENTER ◈
 
 </div>
 
-### Programming & Development
+<table>
+<tr>
+<td align="center" width="33%">
+<a href="#artificial-intelligence">
+<img src="https://img.shields.io/badge/AI-ASSISTANT-7B2FF7?style=for-the-badge&logo=openai"/>
+</a>
+<br/><b>AI SYSTEM</b>
+<br/>Chatbot · AI Tools
+</td>
 
-| Technology | Area |
+<td align="center" width="34%">
+<a href="#programming-skills">
+<img src="https://img.shields.io/badge/CODE-DEVELOPMENT-167DCE?style=for-the-badge&logo=visualstudiocode"/>
+</a>
+<br/><b>PROGRAMMING</b>
+<br/>Web · Software · Coding
+</td>
+
+<td align="center" width="33%">
+<a href="#cyber-security">
+<img src="https://img.shields.io/badge/SECURITY-CYBER-16A085?style=for-the-badge&logo=shield"/>
+</a>
+<br/><b>CYBER SECURITY</b>
+<br/>Security · Privacy
+</td>
+</tr>
+
+<tr>
+<td align="center">
+<a href="#database">
+<img src="https://img.shields.io/badge/DATA-DATABASE-336791?style=for-the-badge&logo=postgresql"/>
+</a>
+<br/><b>DATABASE</b>
+<br/>SQL · Data
+</td>
+
+<td align="center">
+<a href="#cloud-and-tools">
+<img src="https://img.shields.io/badge/CLOUD-TECHNOLOGY-4285F4?style=for-the-badge&logo=googlecloud"/>
+</a>
+<br/><b>CLOUD SYSTEM</b>
+<br/>GitHub · Cloud
+</td>
+
+<td align="center">
+<a href="#projects">
+<img src="https://img.shields.io/badge/PROJECTS-BUILD-FF8C42?style=for-the-badge&logo=github"/>
+</a>
+<br/><b>MY PROJECTS</b>
+<br/>Development
+</td>
+</tr>
+</table>
+
+---
+
+## 👨‍💻 ABOUT ME
+
+Hello! I am **Shree Chandra Yadav**.
+
+Welcome to my GitHub profile. I am developing my knowledge of programming, web development, software systems and emerging technologies.
+
+- 💻 Software Development
+- 🌐 Web Development
+- 🤖 Artificial Intelligence
+- 🔐 Cyber Security Learning
+- 🗄️ Database Systems
+- 🚀 Technology Projects
+
+---
+
+## 🧰 PROGRAMMING SKILLS
+
+<div align="center">
+
+<img src="https://skillicons.dev/icons?i=html,css,js,python,cpp,php,react,nodejs,mysql,github,vscode&theme=dark"/>
+
+</div>
+
+| Technology | Focus |
 |---|---|
-| HTML | Web Structure |
-| CSS | Web Design |
-| JavaScript | Web Programming |
+| HTML & CSS | Web Design |
+| JavaScript | Programming |
 | Python | Programming |
-| C++ | Programming |
-| PHP | Backend Development |
-| React | Frontend Development |
-| Node.js | Backend Development |
+| C++ | Software |
+| PHP | Backend Learning |
+| React | Frontend Learning |
+| Node.js | Backend Learning |
 | SQL | Database |
 
 ---
 
-# 🚀 MY PROJECTS
-
-<div align="center">
-
-<a href="https://github.com/shreechandrayadav123-svg">
-<img src="https://github-readme-stats.vercel.app/api/pin/?username=shreechandrayadav123-svg&repo=shree-chandra-yadav-platform&theme=tokyonight" />
-</a>
-
-</div>
+## 🚀 PROJECTS
 
 ### 1. Personal IT Platform
 
-A planned personal platform containing:
-
 - Professional Portfolio
-- Dynamic Navigation Menu
+- Dynamic Navigation
 - Admin Dashboard
 - Public File Center
 - AI Chatbot
-- User Management
 
-### 2. AI Chatbot
-
-Planned features:
+### 2. AI Assistant
 
 - AI Question & Answer
-- New Chat
+- Programming Help
+- New Conversations
 - Chat History
-- Public Chat Access
 
-### 3. File Management System
-
-Planned features:
+### 3. File Management
 
 - Public File Sharing
 - File Download
 - Private File Access
 - Password Protection
-- Admin File Management
 
 ---
 
-# 🤖 AI ASSISTANT
+## 🤖 ARTIFICIAL INTELLIGENCE
+
+I am exploring AI-powered tools and assistant experiences.
+
+- Conversational question and answer
+- Programming assistance
+- Technical learning support
+- AI-powered applications
+
+---
+
+## 🛡️ CYBER SECURITY
+
+Learning about:
+
+- Account Security
+- Secure Authentication
+- Privacy
+- Responsible Technology
+
+---
+
+## 🗄️ DATABASE
+
+- SQL
+- Data Organization
+- Database Applications
+- Access Permissions
+
+---
+
+## ☁️ CLOUD AND TOOLS
 
 <div align="center">
 
-<img src="https://img.shields.io/badge/AI-ASSISTANT-7B2FF7?style=for-the-badge&logo=openai&logoColor=white" />
-
-</div>
-
-My planned AI Assistant will support:
-
-- Intelligent Conversations
-- Technical Questions
-- Programming Help
-- Learning Assistance
-- Public Access
-
-**Note:** The real AI service will be connected through a secure backend.
-
----
-
-# 📂 PUBLIC FILE CENTER
-
-My future public resource center will provide files that I choose to share.
-
-| Resource | Access |
-|---|---|
-| Public Documents | Planned |
-| Software Projects | Planned |
-| Learning Materials | Planned |
-| Project Files | Planned |
-
-Only files explicitly approved for public access will be shared.
-
----
-
-# 📊 GITHUB STATISTICS
-
-<div align="center">
-
-<img height="180" src="https://github-readme-stats.vercel.app/api?username=shreechandrayadav123-svg&show_icons=true&theme=tokyonight&hide_border=true&count_private=true" />
-
-<img height="180" src="https://github-readme-stats.vercel.app/api/top-langs/?username=shreechandrayadav123-svg&layout=compact&theme=tokyonight&hide_border=true" />
-
-<br/><br/>
-
-<img src="https://streak-stats.demolab.com?user=shreechandrayadav123-svg&theme=tokyonight&hide_border=true" width="95%" />
+<img src="https://skillicons.dev/icons?i=github,git,vscode,linux&theme=dark"/>
 
 </div>
 
 ---
 
-# 🎯 MY GOALS
+## 📊 GITHUB STATISTICS
+
+<div align="center">
+
+<img height="170"
+src="https://github-readme-stats.vercel.app/api?username=shreechandrayadav123-svg&show_icons=true&theme=tokyonight&hide_border=true"/>
+
+<img height="170"
+src="https://github-readme-stats.vercel.app/api/top-langs/?username=shreechandrayadav123-svg&layout=compact&theme=tokyonight&hide_border=true"/>
+
+<img width="95%"
+src="https://streak-stats.demolab.com?user=shreechandrayadav123-svg&theme=tokyonight&hide_border=true"/>
+
+</div>
+
+---
+
+## 🎯 MY GOALS
 
 - Improve Programming Skills
 - Build Professional Websites
-- Develop Useful Applications
-- Explore AI Technology
-- Learn Cyber Security
+- Develop Applications
+- Learn AI Technology
+- Improve Cyber Security Knowledge
 - Create Innovative IT Projects
 
 ---
 
-# 📫 CONNECT WITH ME
+## 📂 PUBLIC RESOURCES
+
+My public resources and project downloads will be shared here.
+
+[View My GitHub Repositories](https://github.com/shreechandrayadav123-svg?tab=repositories)
+
+---
+
+## 📫 CONNECT WITH ME
 
 <div align="center">
 
-<a href="https://github.com/shreechandrayadav123-svg">
-<img src="https://img.shields.io/badge/GitHub-Follow_Me-181717?style=for-the-badge&logo=github" />
-</a>
+[![GitHub](https://img.shields.io/badge/GitHub-Follow_Me-181717?style=for-the-badge&logo=github)](https://github.com/shreechandrayadav123-svg)
 
 </div>
 
 ---
 
-# ⚙️ MY TECHNOLOGY PHILOSOPHY
-
-> Learn continuously. Build intelligently. Improve every day.
-
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:7B2FF7,50:164B78,100:07111F&height=120&section=footer" width="100%"/>
+### LEARN · BUILD · INNOVATE
 
 **© SHREE CHANDRA YADAV**
 
-*Personal Developer Portfolio*
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:07111F,50:164B78,100:7B2FF7&height=110&section=footer" width="100%"/>
 
 </div>
